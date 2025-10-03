@@ -1,0 +1,65 @@
+:root {
+  --dark-background: #1F2937;
+  --green-accent: #4ADF86;
+  --light-gray-text: #D5D4D8;
+  --color-light-bg: #273549;
+  --color-accent-light-green: #55F991;
+  --color-text-white: #FFFFFF;
+  --color-button-green: #10B981;
+  --color-border: #2F3E53;
+}
+
+body {
+    margin: 0;
+    background-color: var(--dark-background);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    
+}
+
+#general-container{
+    padding: 0 1.5rem;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+
+.green-text {
+    color: var(--green-accent);
+}
+
+.sub-text{
+    color: light var(--light-gray-text);
+    font-weight: lighter;
+    font-size: 1.25rem;;
+}
+
+
+#password-container{
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: space-between;
+    gap: 1rem;;
+    border-top: 0.2px solid var(--color-border);
+    padding-top: 1rem;;
+    max-width: 446px
+}
+
+.password{
+    background-color: var(--color-light-bg);
+    color: var(--color-accent-light-green);
+    padding:  0.6rem 2rem;;
+    border-radius: 5px;
+}
+
+#btn-container{
+    margin-bottom: 20px;
+}
+button{
+    background-color: var(--color-button-green);
+    color: white;
+    padding: 0.6rem 1.25rem ;
+    border-radius: 5px;
+    border: none;
+    
+}
